@@ -62,7 +62,8 @@ def spread_to_multiple_neutrals(state):
 
     except StopIteration:
         return
-    
+
+# Goes through sorted planets (by strength) and assigns the next weakest enemy planet to it as a target with growth rate considered (I think)
 def attack_planets(state):
     my_planets = iter(sorted(state.my_planets(), key=lambda p: p.num_ships))
 

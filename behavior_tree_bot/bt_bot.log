@@ -1,995 +1,2780 @@
-INFO:root:
-Selector: High Level Ordering of Strategies
-| Sequence: Virus Strategy
-| | Check: if_neutral_planet_available
-| | Action: spread_to_nearest_neutral_planet
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Order:1 0 55.5
+DEBUG:root:Result: Action: take_it_neutral -> Success
+DEBUG:root:Result: Sequence: High Value Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
+DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:1 9 26.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:1 17 36.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:0 11 13.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:0 12 13.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:0 12 1.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 5 16.0
+DEBUG:root:Order:1 18 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Order:1 4 82.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 11 29.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:9 17 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:12 0 43.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:1 9 42.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:18 6 17.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Order:1 7 84.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:11 19 15.0
+DEBUG:root:Order:1 18 35.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:12 15 60.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:1 5 25.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:12 17 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Order:4 0 38.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 11 35.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 18 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 20 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:4 7 84.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Order:7 6 23.0
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Order:1 10 85.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:11 15 41.0
+DEBUG:root:Order:12 17 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:4 9 21.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Order:0 3 82.0
-DEBUG:root:Order:1 19 56.0
+DEBUG:root:Order:12 3 82.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Order:19 21 59.0
+DEBUG:root:Order:11 16 60.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
-DEBUG:root:Finish turn
-
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
-DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Success
-DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
-DEBUG:root:Order:21 8 84.0
+DEBUG:root:Order:1 21 59.0
+DEBUG:root:Order:0 22 59.0
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
-DEBUG:root:Result: Sequence: Virus Strategy -> Success
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:1 6 13.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Success
 DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
 DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:12 14 60.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:10 19 6.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:17 3 20.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 5 16.0
+DEBUG:root:Order:1 20 26.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:0 18 16.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:11 13 60.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:3 9 12.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Order:7 8 84.0
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Success
+DEBUG:root:Result: Sequence: Proximity Attack -> Success
+DEBUG:root:Result: Selector: High Level Strategy -> Success
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:16 3 41.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:12 2 74.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
-DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 
-DEBUG:root:Executing:Selector: High Level Ordering of Strategies
-DEBUG:root:Executing:Sequence: Virus Strategy
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:3 5 12.0
+DEBUG:root:Order:19 10 6.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:3 9 12.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:2 3 44.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Success
+DEBUG:root:Executing:Action: take_it_neutral
+DEBUG:root:Result: Action: take_it_neutral -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:3 20 14.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Success
+DEBUG:root:Executing:Action: spread_to_nearest_neutral_planet
+DEBUG:root:Result: Action: spread_to_nearest_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
 DEBUG:root:Executing:Check: if_neutral_planet_available
 DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
-DEBUG:root:Result: Sequence: Virus Strategy -> Failure
-DEBUG:root:Result: Selector: High Level Ordering of Strategies -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:19 6 21.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Order:19 10 6.0
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
+DEBUG:root:Finish turn
+
+DEBUG:root:Executing:Selector: High Level Strategy
+DEBUG:root:Executing:Sequence: High Value Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_neutral_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_neutral_planet -> Failure
+DEBUG:root:Result: Sequence: High Value Attack -> Failure
+DEBUG:root:Executing:Sequence: Vulnerable Attack
+DEBUG:root:Executing:Check: have_planet_twice_as_large_as_some_enemy_planet
+DEBUG:root:Result: Check: have_planet_twice_as_large_as_some_enemy_planet -> Success
+DEBUG:root:Executing:Action: attack_planets
+DEBUG:root:Result: Action: attack_planets -> Failure
+DEBUG:root:Result: Sequence: Vulnerable Attack -> Failure
+DEBUG:root:Executing:Sequence: Proximity Attack
+DEBUG:root:Executing:Check: if_neutral_planet_available
+DEBUG:root:Result: Check: if_neutral_planet_available -> Failure
+DEBUG:root:Result: Sequence: Proximity Attack -> Failure
+DEBUG:root:Result: Selector: High Level Strategy -> Failure
 DEBUG:root:Finish turn
 

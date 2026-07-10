@@ -23,17 +23,35 @@ from planet_wars import PlanetWars, finish_turn
 # of winning against all the 5 opponent bots
 def setup_behavior_tree():
 
-    # Top-down construction of behavior tree
+    root = Selector(name="High Level Strategy")
 
-    root = Selector(name='High Level Ordering of Strategies')
+    # Priority :  Weaken Neutrals, Weaken Enemies, Spread to Neutrals
 
-    # Virus strategy which just spreads to the nearest neutral node
-    virus_sequence = Sequence(name='Virus Strategy')
-    spread_check = Check(if_neutral_planet_available)
-    spread_action = Action(spread_to_nearest_neutral_planet)
-    virus_sequence.child_nodes = [spread_check, spread_action]
+    # Checks if we have the capacity to take a higher value neutral right away target and takes it
+    high_value_neutral_sequence = Sequence(name="High Value Attack")
+    value_check = Check(have_planet_twice_as_large_as_some_neutral_planet)
+    high_value_attack = Action(take_it_neutral)
+    high_value_neutral_sequence.child_nodes = [value_check, high_value_attack]
 
-    root.child_nodes = [virus_sequence]
+    # Checks if we have the capacity to take safe attacks and calls attack_planets to assign each planet a target and weaken enemy
+    vulnerable_attack_sequence = Sequence(name="Vulnerable Attack")
+    vulnerable_check = Check(have_planet_twice_as_large_as_some_enemy_planet)
+    vulnerable_attack = Action(attack_planets)
+    vulnerable_attack_sequence.child_nodes = [vulnerable_check, vulnerable_attack]
+
+    # Prioritizes nearby neutral planets if no high priority targets for spread
+    virus_sequence = Sequence(name="Proximity Attack")
+    virus_check = Check(if_neutral_planet_available)
+    virus_attack = Action(spread_to_nearest_neutral_planet)
+    virus_sequence.child_nodes = [virus_check, virus_attack]
+
+    root.child_nodes = [
+        high_value_neutral_sequence,
+        vulnerable_attack_sequence,
+        virus_sequence,
+    ]
+
+    return root
 
     """ # Old bot code for safekeeping
     root = Selector(name='High Level Ordering of Strategies')
@@ -50,9 +68,10 @@ def setup_behavior_tree():
 
 
     root.child_nodes = [offensive_plan, spread_sequence, attack.copy()]
-    """
+
     logging.info('\n' + root.tree_to_string())
     return root
+    """
 
 # You don't need to change this function
 def do_turn(state):
