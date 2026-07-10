@@ -24,6 +24,18 @@ from planet_wars import PlanetWars, finish_turn
 def setup_behavior_tree():
 
     # Top-down construction of behavior tree
+
+    root = Selector(name='High Level Ordering of Strategies')
+
+    # Virus strategy which just spreads to the nearest neutral node
+    virus_sequence = Sequence(name='Virus Strategy')
+    spread_check = Check(if_neutral_planet_available)
+    spread_action = Action(spread_to_nearest_neutral_planet)
+    virus_sequence.child_nodes = [spread_check, spread_action]
+
+    root.child_nodes = [virus_sequence]
+
+    """ # Old bot code for safekeeping
     root = Selector(name='High Level Ordering of Strategies')
 
     offensive_plan = Sequence(name='Offensive Strategy')
@@ -38,7 +50,7 @@ def setup_behavior_tree():
 
 
     root.child_nodes = [offensive_plan, spread_sequence, attack.copy()]
-
+    """
     logging.info('\n' + root.tree_to_string())
     return root
 
