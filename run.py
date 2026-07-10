@@ -2,8 +2,6 @@ import subprocess
 import os, sys
 
 
-
-
 def show_match(bot, opponent_bot, map_num):
     """
         Runs an instance of Planet Wars between the two given bots on the specified map. After completion, the
