@@ -45,15 +45,30 @@ def setup_behavior_tree():
     virus_attack = Action(spread_to_nearest_neutral_planet)
     virus_sequence.child_nodes = [virus_check, virus_attack]
 
+    defense_sequence = Sequence(name="Defense")
+    defense_check = Check(need_defending)
+    defense_action = Action(defend_valuables)
+    defense_sequence.child_nodes = [defense_check, defense_action]
+
+    aggressive_sequence = Sequence(name="Aggressive")
+    aggressive_check = Check(need_aggro)
+    aggressive_action = Action(aggressive_spread)
+    aggressive_sequence.child_nodes = [aggressive_check, aggressive_action]
+
     root.child_nodes = [
         high_value_neutral_sequence,
         vulnerable_attack_sequence,
         virus_sequence,
+        defense_sequence,
+        aggressive_sequence
     ]
 
     return root
+"""
 
-    """ # Old bot code for safekeeping
+    
+
+    # Old bot code for safekeeping
     root = Selector(name='High Level Ordering of Strategies')
 
     offensive_plan = Sequence(name='Offensive Strategy')

@@ -21,3 +21,38 @@ def have_planet_twice_as_large_as_some_neutral_planet(state):
     return any(my_planet.num_ships > 2 * neutral_planet.num_ships
                for my_planet in state.my_planets()
                for neutral_planet in state.neutral_planets())
+
+def need_defending(state):
+    for my_planet in state.my_planets():
+        enemy_incoming = sum(fleet.num_ships for fleet in state.enemy_fleets() if fleet.destination_planet == my_planet.ID)
+        friendly_incoming = sum(fleet.num_ships for fleet in state.my_fleets() if fleet.destination_planet == my_planet.ID)
+
+        if my_planet.num_ships + friendly_incoming < enemy_incoming + 1:
+            return True
+
+    return False
+
+def need_aggro(state):
+
+    if need_defending(state):
+        return False
+
+    #total number of ships for everybody
+    my_total = sum(p.num_ships for p in state.my_planets()) + sum(f.num_ships for f in state.my_fleets())
+    enemy_total = sum(p.num_ships for p in state.enemy_planets()) + sum(f.num_ships for f in state.enemy_fleets())
+
+    if enemy_total == 0:
+        return False
+
+    #for now requires a 20% lead to return true
+    advantage_ratio = 1.2
+    #require this amount of more ships regardless of ratio
+    min_advantage = 10
+
+    if my_total >= enemy_total * advantage_ratio:
+        return True
+
+    if my_total - enemy_total >= min_advantage:
+        return True
+
+    return False
