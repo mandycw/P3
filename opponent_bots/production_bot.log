@@ -1,459 +1,110 @@
-DEBUG:root:Order:2 15 79.0
+DEBUG:root:Order:2 7 91.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 19 15.0
+DEBUG:root:Order:2 11 9.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 20 15.0
+DEBUG:root:Order:2 12 9.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 13 3.0
+DEBUG:root:Order:2 17 4.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 14 3.0
+DEBUG:root:Order:2 18 4.0
 DEBUG:root:Finish turn
 
+DEBUG:root:Order:2 9 2.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 11 14.0
+DEBUG:root:Order:2 13 9.0
 DEBUG:root:Finish turn
 
+DEBUG:root:Order:2 10 2.0
 DEBUG:root:Finish turn
 
+DEBUG:root:Order:2 14 9.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 12 14.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:15 7 11.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
+DEBUG:root:Order:2 15 25.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 5 28.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:11 19 12.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:15 6 28.0
-DEBUG:root:Order:11 17 18.0
+DEBUG:root:Order:9 16 25.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 20 9.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 3 32.0
+DEBUG:root:Order:12 7 19.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:11 21 37.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:15 19 14.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:14 6 34.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:7 20 13.0
+DEBUG:root:Order:16 14 13.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:12 18 47.0
-DEBUG:root:Order:2 17 22.0
+DEBUG:root:Order:11 17 15.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
+DEBUG:root:Order:16 13 23.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:7 19 16.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:15 9 64.0
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:11 10 64.0
-DEBUG:root:Order:7 20 33.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
+DEBUG:root:Order:11 7 22.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Order:2 17 38.0
-DEBUG:root:Order:3 5 26.0
-DEBUG:root:Order:13 6 44.0
+DEBUG:root:Order:17 13 10.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn
 
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 19 47.0
-DEBUG:root:Order:7 18 63.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 16 79.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:2 20 10.0
-DEBUG:root:Order:14 15 22.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:2 11 27.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:2 20 37.0
-DEBUG:root:Order:14 19 18.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 17 20.0
-DEBUG:root:Order:7 18 34.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:13 6 42.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 10 42.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 20 16.0
-DEBUG:root:Order:2 19 14.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:14 22 69.0
-DEBUG:root:Order:7 16 66.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:2 12 78.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 18 36.0
-DEBUG:root:Order:21 9 30.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 19 17.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:13 20 24.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 6 44.0
-DEBUG:root:Order:11 2 27.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 15 42.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 5 8.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 1 80.0
-DEBUG:root:Order:21 22 78.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 10 42.0
-DEBUG:root:Order:7 19 17.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 18 34.0
-DEBUG:root:Order:3 9 38.0
-DEBUG:root:Order:11 17 16.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 20 15.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 19 17.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 6 42.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 17 16.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 20 18.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 18 34.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:2 22 66.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 9 64.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 13 51.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 17 44.0
-DEBUG:root:Order:11 10 38.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 19 16.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 2 22.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 20 27.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 18 34.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 6 44.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 15 50.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 5 14.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 9 38.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 17 24.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 7 12.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:21 20 18.0
-DEBUG:root:Order:2 18 28.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 17 54.0
-DEBUG:root:Order:11 14 53.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:2 6 36.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 20 29.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 9 40.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 18 34.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 20 18.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 15 42.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:11 3 42.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 5 18.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 0 24.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:3 7 17.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 0 6.0
-DEBUG:root:Finish turn
-
-DEBUG:root:Order:7 20 23.0
 DEBUG:root:Finish turn
 
 DEBUG:root:Finish turn

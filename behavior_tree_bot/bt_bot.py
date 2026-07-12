@@ -25,25 +25,29 @@ def setup_behavior_tree():
 
     root = Selector(name="High Level Strategy")
 
-    # Priority :  Weaken Neutrals, Weaken Enemies, Spread to Neutrals
+    slow_enemy_sequence = Sequence(name="Take Highest Growth Enemy")
+    slow_enemy_check = Check(lambda state: have_planet_arbitrarily_large_as_enemy_planet(state, 1.2))
+    slow_enemy_check2 = Check(have_largest_fleet)
+    slow_enemy_attack = Action(spread_to_strongest_enemy_planet)
+    slow_enemy_sequence.child_nodes = [slow_enemy_check, slow_enemy_check2, slow_enemy_attack]
 
-    # Checks if we have the capacity to take a higher value neutral right away target and takes it
-    high_value_neutral_sequence = Sequence(name="High Value Attack")
+    high_value_neutral_sequence = Sequence(name="Take Highest Growth Neutral")
     value_check = Check(have_planet_twice_as_large_as_some_neutral_planet)
+    value_check2 = Check(have_largest_fleet)
     high_value_attack = Action(take_it_neutral)
     high_value_neutral_sequence.child_nodes = [value_check, high_value_attack]
 
-    # Checks if we have the capacity to take safe attacks and calls attack_planets to assign each planet a target and weaken enemy
-    vulnerable_attack_sequence = Sequence(name="Vulnerable Attack")
-    vulnerable_check = Check(have_planet_twice_as_large_as_some_enemy_planet)
+    vulnerable_attack_sequence = Sequence(name="Mass Attack Enemies")
+    vulnerable_check = Check(
+    lambda state: have_planet_arbitrarily_large_as_enemy_planet(state, 1))
     vulnerable_attack = Action(attack_planets)
     vulnerable_attack_sequence.child_nodes = [vulnerable_check, vulnerable_attack]
 
-    # Prioritizes nearby neutral planets if no high priority targets for spread
-    virus_sequence = Sequence(name="Proximity Attack")
-    virus_check = Check(if_neutral_planet_available)
-    virus_attack = Action(spread_to_nearest_neutral_planet)
-    virus_sequence.child_nodes = [virus_check, virus_attack]
+    spread_sequence = Sequence(name="Take Most Efficient Neutrals")
+    spread_check = Check(if_neutral_planet_available)
+    spread_check2 = Check(have_largest_fleet)
+    spread_attack = Action(spread_to_best_neutral_planets)
+    spread_sequence.child_nodes = [spread_check, spread_check2, spread_attack]
 
     defense_sequence = Sequence(name="Defense")
     defense_check = Check(need_defending)
@@ -52,41 +56,20 @@ def setup_behavior_tree():
 
     aggressive_sequence = Sequence(name="Aggressive")
     aggressive_check = Check(need_aggro)
+    aggressive_check2 = Check(have_largest_fleet)
     aggressive_action = Action(aggressive_spread)
-    aggressive_sequence.child_nodes = [aggressive_check, aggressive_action]
+    aggressive_sequence.child_nodes = [aggressive_check, aggressive_check2, aggressive_action]
 
+    # General strategy is to make sure enemy doesn't have high growth planets, attack if safe, then prioritize high growth neutrals and defend if necessary.
     root.child_nodes = [
+        slow_enemy_sequence,
+        aggressive_sequence,
+        spread_sequence,
         high_value_neutral_sequence,
         vulnerable_attack_sequence,
-        virus_sequence,
         defense_sequence,
-        aggressive_sequence
     ]
-
     return root
-"""
-
-    
-
-    # Old bot code for safekeeping
-    root = Selector(name='High Level Ordering of Strategies')
-
-    offensive_plan = Sequence(name='Offensive Strategy')
-    largest_fleet_check = Check(have_largest_fleet)
-    attack = Action(attack_planets)
-    offensive_plan.child_nodes = [largest_fleet_check, attack]
-
-    spread_sequence = Sequence(name='Spread Strategy')
-    neutral_planet_check = Check(if_neutral_planet_available)
-    spread_action = Action(spread_to_multiple_neutrals)
-    spread_sequence.child_nodes = [neutral_planet_check, spread_action]
-
-
-    root.child_nodes = [offensive_plan, spread_sequence, attack.copy()]
-
-    logging.info('\n' + root.tree_to_string())
-    return root
-    """
 
 # You don't need to change this function
 def do_turn(state):

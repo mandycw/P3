@@ -1,7 +1,8 @@
 import subprocess
 import os, sys
 
-
+failures = 0
+wins = 0
 def show_match(bot, opponent_bot, map_num):
     """
         Runs an instance of Planet Wars between the two given bots on the specified map. After completion, the
@@ -43,9 +44,11 @@ def test(bot, opponent_bot, map_num):
             break
         elif 'Player 1 Wins!' in line:
             print(bot_name,'wins!')
+            return "win"
             break
         elif 'Player 2 Wins!' in line:
             print(opponent_name,'wins!')
+            return "fail"
             break
 
         if return_code is not None:
@@ -60,14 +63,32 @@ if __name__ == '__main__':
                  'opponent_bots/defensive_bot.py',
                  'opponent_bots/production_bot.py']
 
-    maps = [71, 12, 24, 55, 7]
+    #maps = [1, 1, 1, 1, 1, 2, 2, 2, 2, 2]
 
     my_bot = 'behavior_tree_bot/bt_bot.py'
     show = len(sys.argv) < 2 or sys.argv[1] == "show"
-    for opponent, map in zip(opponents, maps):
+    #for opponent, map in zip(opponents, maps):
         # use this command if you want to observe the bots
-        if show:
-            show_match(my_bot, opponent, map)
-        else:
+        #if show:
+            #show_match(my_bot, opponent, map)
+        #else:
             # use this command if you just want the results of the matches reported
-            test(my_bot, opponent, map)
+            #test(my_bot, opponent, map)'''
+
+
+maps = range(1, 101)
+
+# Adjusted run.py to play all maps and report win ratio after each round
+for opponent in opponents:
+    bot_wins = 0
+    bot_failures = 0
+    for map_ in maps:
+        if show:
+            show_match(my_bot, opponent, map_)
+        else:
+            result = test(my_bot, opponent, map_)
+            if result == "win":
+                bot_wins += 1
+            elif result == "fail":
+                bot_failures += 1
+        print(bot_wins, bot_failures)

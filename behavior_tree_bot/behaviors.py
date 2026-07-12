@@ -88,92 +88,100 @@ def attack_planets(state):
             i += 1
 
 
-# Spread to strongest enemy planet, using players strongest planet
+# Attacks the strongest enemy planet in terms of growth rate if a planet is available to take it
 def spread_to_strongest_enemy_planet(state):
-    # If fleet already busy something, return failure
     if len(state.my_fleets()) >= 1:
         return False
-
-    # Grab the strongest player planet from the current state
+    
+    # (1) Find strongest owned planet and strongest enemy planet
     strongest_planet = max(state.my_planets(), key=lambda p: p.num_ships, default=None)
+    strongest_enemy_planet = max(state.enemy_planets(), key=lambda p: p.growth_rate, default=None)
 
-    # Grab the strongest enemy planet from the current state
-    strongest_enemy_planet = max(state.enemy_planets(), key=lambda p: p.num_ships, default=None)
-
-    # If somehow no valid target, return failure
+    # (2) Check for valid positions
     if not strongest_planet or not strongest_enemy_planet:
         return False
 
-    # Consider enemy gets bigger, so consider how many ACTUAL ships needed
-    sent_ships = strongest_enemy_planet.num_ships + \
-        state.distance(strongest_planet.ID, strongest_enemy_planet.ID) * strongest_enemy_planet.growth_rate + 1
+    # (3) Calculate required ships to take the strongest enemy planet
+    required_ships = strongest_enemy_planet.num_ships + state.distance(strongest_planet.ID, strongest_enemy_planet.ID) * strongest_enemy_planet.growth_rate + 1
 
-    if strongest_planet.num_ships <= sent_ships:
+    # (4) Check if enough ships are available one last time before sending the order
+    if strongest_planet.num_ships <= required_ships:
         return False
 
-    return issue_order(state, strongest_planet.ID, strongest_enemy_planet.ID, sent_ships)
+    return issue_order(state, strongest_planet.ID, strongest_enemy_planet.ID, required_ships)
 
-# Spreads to the nearest neutral planet
-def spread_to_nearest_neutral_planet(state):
-    # Keep track of whether orders were given
+# Checks for the best neutral planet based on the metrics of growth rate, distance, and ship cost for every owned planet. Assigns them orders to attack best neutral
+def spread_to_best_neutral_planets(state):
+    # (1) Track if any orders were given, since function sends out multiple
     orders_given = False
 
-    # Ignore neutral planets that already have one of our fleets headed there.
+    # (2) Ignore any actively targeted planets and sort owned planets by strength and build list of available neutrals
     targeted_planet_ids = {fleet.destination_planet for fleet in state.my_fleets()}
-
-    # Use stronger planets first so nearest grabs are more likely to succeed.
     my_planets = sorted(state.my_planets(), key=lambda p: p.num_ships, reverse=True)
     neutral_planets = [planet for planet in state.neutral_planets()
                        if planet.ID not in targeted_planet_ids]
 
+    # (3) Return false if no planets on either side available
     if not my_planets or not neutral_planets:
         return False
-    
-    
 
-    # For each of our planets, take the nearest neutral we can actually afford.
+    # (4) For every owned planet, find the best neutral planet to assign an order to based on growth rate, distance, and cost for optimal selection
     for my_planet in my_planets:
         if not neutral_planets:
             break
         
-        target = min(neutral_planets, key=lambda p: state.distance(my_planet.ID, p.ID))
-        required_ships = target.num_ships * 1.2
+        best_target = None
+        best_overall = 99999999
+        best_cost = 0
+        
+        for neutral in neutral_planets:
+            distance = state.distance(my_planet.ID, neutral.ID)
 
-        if my_planet.num_ships > required_ships and issue_order(state, my_planet.ID, target.ID, required_ships):
-            neutral_planets.remove(target)
-            orders_given = True
+            cost = int(neutral.num_ships + distance + 1)
 
-    # Return whether or not orders were given and taken successfully
+            if my_planet.num_ships <= cost:
+                continue
+            
+            score = neutral.growth_rate * 5 - cost - distance
+            if score > best_overall:
+                best_overall = score
+                best_target = neutral
+                best_cost = cost
+    # (5) If target selected, send out order for that planet after all neutrals traversed for particular owned planet. Return if any orders were given
+        if best_target:
+            if(issue_order(state, my_planet.ID, best_target.ID, best_cost)):
+                neutral_planets.remove(best_target)
+                orders_given = True
+
     return orders_given
 
-# Takes the strongest planet and sends its ships to the the highest value neutral planet that is less than half the value of the strongest planet
+# Finds the single highest growth rate neutral and assigns the strongest planet to take it with a safety cushion of 1.5x the number required ships
 def take_it_neutral(state):
     if len(state.my_fleets()) >= 1:
         return False
 
-    # Find my strongest planet
+    # (1) Find the strongest owned planet and the highest growth rate neutral planet
     strongest_planet = max(state.my_planets(), key=lambda t: t.num_ships, default=None)
+    
     if not strongest_planet:
         return False
-
-    # Find the max value neutral planet that is less than half the value of the strongest planet
+    
     target_planet = max(
         (planet for planet in state.neutral_planets() if planet.num_ships < strongest_planet.num_ships / 2),
-        key=lambda p: p.num_ships,
+        key=lambda p: p.growth_rate,
         default=None
     )
 
-    # If no target found return false
+    # (2) If no target planet, return False as orders can't be given
     if not target_planet:
         return False
 
-    # Calculate the number of ships needed to take the neutral planet (with some buffer for security)
-    ships_sent = target_planet.num_ships + (target_planet.num_ships / 2)
-    if strongest_planet.num_ships <= ships_sent:
+    # (3) Set amounts of ships sent with a buffer of 1.5 for security. Send out order if enough ships present
+    ships_required = target_planet.num_ships * 1.5
+    if strongest_planet.num_ships <= ships_required:
         return False
 
-    # Check if the ships sent is greater than available, if it is cancel order, else send it
-    return issue_order(state, strongest_planet.ID, target_planet.ID, ships_sent)
+    return issue_order(state, strongest_planet.ID, target_planet.ID, ships_required)
 
 #defend, sends ships from stronger planets to weaker ones
 def defend(state):
